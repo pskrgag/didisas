@@ -310,6 +310,7 @@ version = "0.1.0"
 dependencies = [
  "anyhow",
  "capstone",
+ "capstone-sys",
  "clap",
  "crossterm 0.29.0",
  "object",

@@ -6,6 +6,7 @@ edition = "2024"
 [dependencies]
 anyhow = "1"
 capstone = "0.13"
+capstone-sys = "0.17"
 clap = { version = "4", features = ["derive"] }
 crossterm = "0.29"
 object = "0.36"

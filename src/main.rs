@@ -1,5 +1,6 @@
 mod app;
 mod binary;
+mod search;
 mod source;
 mod ui;
 
